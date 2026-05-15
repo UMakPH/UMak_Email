@@ -13,6 +13,10 @@ out/
 .cache/
 *.tsbuildinfo
 
+# react-email
+.react-email/
+.react-email-out/
+
 # Logs
 *.log
 npm-debug.log*
